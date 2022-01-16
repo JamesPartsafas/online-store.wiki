@@ -1,5 +1,5 @@
 ### Participants
-James Partsafas, Christina Darstbanian
+James Partsafas, Christina Darstbanian, Ghaith Chrit, Divleen Kaur Ahluwalia, Sriram Kanagalingham, Tony Yang, Jan Mikhail Alexei Ong
 
 Meeting was arranged for January 7, 2021 for initial discussions on a tech stack.
 
