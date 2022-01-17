@@ -49,7 +49,7 @@ Ghaith Chrit, James Partsafas, Christina Darstbanian, Divleen Kaur Ahluwalia, Sr
 
 ### Decisions:
 
-- It was tentatively agreed that the project will be deployed using Heruko.
+- It was tentatively agreed that the project will be deployed using Heroku.
 
 - The project will use PostgreSQL instead of MySQL due to the ease of deployment of PostgreSQL compared to MySQL.
 
