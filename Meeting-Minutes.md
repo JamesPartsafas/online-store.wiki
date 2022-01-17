@@ -1,0 +1,131 @@
+This page includes all the meeting minutes for this project
+
+***
+
+**Meeting #1 January 7, 2022 - 19:30**
+
+### Participants
+James Partsafas, Christina Darstbanian, Ghaith Chrit, Divleen Kaur Ahluwalia, Sriram Kanagalingham, Tony Yang, Jan Mikhail Alexei Ong
+
+Meeting was arranged for January 7, 2022 for initial discussions on a tech stack.
+
+Discussion was separated into 3 sections: Database, Backend, Frontend
+
+### Database
+#### SQL vs NoSQL: 
+- NoSQL: Scales horizontally. Has a more flexible schema. Certain implementations may encounter difficulties with ACID properties. Does not model relations well.
+- SQL: Scales vertically. Has a more defined schema. Most implementations respect ACID properties. Models relations well.
+
+*Decision*: A SQL database suits our purposes better. For an online store, respecting ACID properties is important and complex relations (such as those between users, orders, and products) must be modeled. As the store is expected to remain relatively small, the horizontal scaling of a NoSQL approach is less attractive.
+
+#### SQL Database
+- MySQL: Wide availability. Many team members have familiarity with it. Support from many backend languages is easier to set up.
+- Postgresql: It is object-relational, which may be useful in certain instances. It is easier to set up on certain hosting services, such as Heroku.
+
+*Decision*: Postgresql suits our needs better.
+
+### Backend
+- PHP Laravel: Many team members are familiar with PHP. Laravel allows easy implementation of important features, such as user authentication and database access. Laravel also has a built in templating system.
+- C# ASP.NET Core: Useful for large-scale enterprise solutions, which our application is not expected to reach. Requires complex configuration, especially for team members working from a non-Windows machine. Hosting can be expensive.
+- Node.js + Express: Allows team to use Javascript for both frontend and backend. Works well with IO-heavy applications. It runs on a single-threaded event-based asynchronous event loop, which may be complex for certain team members and reduce productivity until it is fully understood.
+
+*Decision*: PHP Laravel suits our needs more closely and integrates well with our database and frontend.
+
+### Frontend
+HTML, CSS, and Javascript are used by necessity. Additionally:
+- SASS: Allows for easier reuse of styles. May require additional configuration to compile down to CSS.
+- Bootstrap: Allows easy access to many existing styles. Increases the website download size, however many users already have Bootstrap cached on their machine.
+- Tailwind: Very verbose. Does not separate style and markup.
+- React: Allows for a seamless UI, especially if built as a multi-page app. Increases initial page load time. May have implementation difficulties, such as complex requirements for state management.
+
+*Decision*: SASS and Bootstrap suit our needs and integrate well with Laravel's Blade templates.
+
+***
+
+**Meeting #2 January 16, 2022 - 13:00**
+
+### Participants
+Ghaith Chrit, James Partsafas, Christina Darstbanian, Divleen Kaur Ahluwalia, Sriram Kanagalingham, Tony Yang, Jan Mikhail Alexei Ong
+
+### Decisions:
+
+- It was tentatively agreed that the project will be deployed using Heruko.
+
+- The project will use PostgreSQL instead of MySQL due to the ease of deployment of PostgreSQL compared to MySQL.
+
+- Meetings are tentatively scheduled every Friday after the lecture* with the possibility of changing the meeting time to Sunday in case of unforeseen events.
+
+*The lecture officially ends at 20:15, however the lecture can and usually ends before that.
+
+### User Story
+After examining multiple different e-commerce website, the team found three main user stories/requirements
+
+- View of product list: The ability of the user to navigate through the website to look at different products.
+- User Authentication: In order for the user to purchase products, the user must log in or register to create a new account if they do not have an account.
+- Purchasing Products: This is the core functionality of the e-commerce website, where the user can add different products to their basket and then proceed to checkout. 
+
+More details about the user specification will be released soon.
+
+### Tasks Breakdown:
+
+For the first sprint the assigned tasks are shown below:
+
+- Update the Readme.md:
+    * Sriram Kanagalingham
+    * Divleen Kaur Ahluwalia
+    * Tony Yang
+
+- Document the meeting minute for the first meeting: 
+    * James Partsafas
+
+- Document the meeting minute for the second meeting: 
+    * Ghaith Chrit
+
+- Asset Upload:
+    * Jan Mikhail Alexei Ong
+
+- Create the user stories:
+    * Christina Darstbanian
+
+### Groups Breakdown:
+
+Depending of the expertise of each contributor, each member was assigned into a different group.
+
+1. Full Stack Developers:
+    * Ghaith Chrit
+    * Divleen Kaur Ahluwalia
+
+2. Frontend Developers:
+    * Jan Mikhail Alexei Ong
+    * Christina Darstbanian
+    * Tony Yang
+
+3. Backend Developers:
+    * James Partsafas
+    * Sriram Kanagalingham
+
+4. Database Developers:
+    * Ghaith Chrit
+    * James Pastsafas
+    * Sriram Kanagalingham 
+
+5. DevOps developers:
+    * Ghaith Chrit
+    * Christina Darstbanian
+
+*Individuals are not limited to working in their area of expertise. In other words a person who is a frontend developer can work in backend development if they want to.*
+
+### Agreed Agenda For Next Meeting
+1. Decide on a team leader
+2. Review tasks of sprint 1
+3. Discuss sprint 2 tasks
+4. Decide on the website name and logo
+
+***
+
+### Meeting Minute Contributers
+
+This is to keep track of those who documented the meeting minutes.
+
+- Meeting Minutes Number 1: James Partsafas
+- Meeting Minutes Number 2: Ghaith Chrit
