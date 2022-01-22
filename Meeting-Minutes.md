@@ -42,7 +42,7 @@ HTML, CSS, and Javascript are used by necessity. Additionally:
 
 ***
 
-**Meeting #2 January 16, 2022 - 13:00**
+## Meeting #2 January 16, 2022 - 13:00
 
 ### Participants
 Ghaith Chrit, James Partsafas, Christina Darstbanian, Divleen Kaur Ahluwalia, Sriram Kanagalingham, Tony Yang, Jan Mikhail Alexei Ong
@@ -121,11 +121,60 @@ Depending of the expertise of each contributor, each member was assigned into a 
 3. Discuss sprint 2 tasks
 4. Decide on the website name and logo
 
+## Meeting #3 January 21, 2022 - 12:30
+
+### Participants
+Ghaith Chrit, James Partsafas, Christina Darstbanian, Divleen Kaur Ahluwalia, Sriram Kanagalingham, Tony Yang, Jan Mikhail Alexei Ong
+
+### -Sprint 1 completed-
+
+### Branch naming convention
+- Format: [issue id]-[action]-[subject]-[specification]
+- Ex: 13-add-readme-description
+
+### Issue title naming convention
+- User stories: As a <user, admin, visitor>, I want to be able to <do something>
+- Regular issue ex: Add database column for user credit card
+- Be more specific with issue description, 1 pull request per issue
+
+### Features
+1. Browsing items
+    - User login/register: admin/normal user
+    - Add products (admin)
+    - Look through the products, should be able to browse by category
+    - Check a product’s details
+    - *Anybody can browse by category without login
+2. Adding products to the cart
+    - Add a product to the cart, the user should be able to set the number of products to buy (normal user)
+    - Change the quantity of a product in the cart (normal user)
+    - Remove a product from the cart (normal user)
+    - *User must login before adding to cart
+    - *Admin cannot buy
+3. Checking out
+    - Add a payment method (dummy card) (normal user)
+    - Check the subtotal (+tax, shipping fee) (normal user)
+    - Place an order (normal user)
+    - View the current orders (normal user)
+    - Cancel and order (normal user)
+    - *Normal users can view their past orders
+
+### New issues
+- Create base website (#26): James
+- Host the website (#27): Christina and Ghaith
+- Change core features in readme.md (#28): Sriram
+
+### Modifications
+- Purchase items (#11) : Sprint 2 -> Sprint 3
+- Use Docker for containers
+- Team Leader (Scrum Master): Ghaith Chrit
+- Local/session storage for cart?
+
 ***
 
-### Meeting Minute Contributers
+## Meeting Minute Contributors
 
 This is to keep track of those who documented the meeting minutes.
 
 - Meeting Minutes Number 1: James Partsafas
 - Meeting Minutes Number 2: Ghaith Chrit
+- Meeting Minutes Number 3: Tony Yang
