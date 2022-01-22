@@ -20,7 +20,7 @@ Additionally, you will have to add a new app key. Simply run:
 `php artisan key:generate`
 
 ### 4: Start database
-This next section assumes you will be running Postgres from Docker. After starting Docker, simply run the following command from within the `amaznot` folder in Git Bash or an equivalent:
+This next section assumes you will be running Postgres from Docker. First, ensure that in your `php.ini` file, the line `extension=pdo_pgsql` is uncommented. Then, after starting Docker, simply run the following command from within the `amaznot` folder in Git Bash or an equivalent:
 
 `./setUpDB.sh`
 
