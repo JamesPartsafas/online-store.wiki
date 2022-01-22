@@ -15,6 +15,9 @@ Once cloned, cd into the `amaznot` folder and run:
 
 ### 3: Setup .env file
 Create a file in the `amaznot` folder titled `.env` and copy the contents of `.env.example` to it.
+Additionally, you will have to add a new app key. Simple run:
+
+`php artisan key:generate`
 
 ### 4: Start database
 This next section assumes you will be running Postgres from Docker. After starting Docker, simply run the following command from within the `amaznot` folder in Git Bash or an equivalent:
