@@ -2,7 +2,7 @@ This page includes all the meeting minutes for this project
 
 ***
 
-**Meeting #1 January 7, 2022 - 19:30**
+## Meeting #1 January 7, 2022 - 19:30
 
 ### Participants
 James Partsafas, Christina Darstbanian, Ghaith Chrit, Divleen Kaur Ahluwalia, Sriram Kanagalingham, Tony Yang, Jan Mikhail Alexei Ong
