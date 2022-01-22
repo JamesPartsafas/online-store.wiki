@@ -15,7 +15,7 @@ Once cloned, cd into the `amaznot` folder and run:
 
 ### 3: Setup .env file
 Create a file in the `amaznot` folder titled `.env` and copy the contents of `.env.example` to it.
-Additionally, you will have to add a new app key. Simple run:
+Additionally, you will have to add a new app key. Simply run:
 
 `php artisan key:generate`
 
