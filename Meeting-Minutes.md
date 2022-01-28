@@ -171,6 +171,42 @@ Ghaith Chrit, James Partsafas, Christina Darstbanian, Divleen Kaur Ahluwalia, Sr
 
 ***
 
+## Meeting #4 January 28, 2022 - 12:30 pm
+**Participants**
+Ghaith Chrit, James Partsafas, Christina Darstbanian, Divleen Kaur Ahluwalia, Sriram Kanagalingham, Tony Yang, Jan Mikhail Alexei Ong
+
+## Topics Discussed:
+ 
+## Requirements Needed for Front End 
+* Implementation of  the chosen front-end style, design and structure.
+* Display homepage, product page, login page and  error page.
+* Having a special page for admin and display the cart. 
+* Implement the user authentication.
+
+## Requirements Needed for Back End
+* Implement the back end functionalities of login page,cart.
+* Implement the user authentication
+
+## Requirements Needed for Database
+* Adding a user table to database.
+
+Additionally discussed about  testing cases.
+
+## Task division 
+* Front end related tasks will be divided among front end developers 
+* Back end related tasks will be divided among Back end developers 
+
+### New issues
+* Allow visitor to browse product lists #40
+* Add User Table to Database #48
+* Add User authentication to backend #49
+* Add Test Running on PR #50
+
+
+### Assignment due by next meeting:
+Finish both front and back-end implementation of homepage, login page, authentication.
+
+
 ## Meeting Minute Contributors
 
 This is to keep track of those who documented the meeting minutes.
@@ -178,3 +214,4 @@ This is to keep track of those who documented the meeting minutes.
 - Meeting Minutes Number 1: James Partsafas
 - Meeting Minutes Number 2: Ghaith Chrit
 - Meeting Minutes Number 3: Tony Yang
+- Meeting Minutes Number 4: Christina Darstbanian
