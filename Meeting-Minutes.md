@@ -174,8 +174,6 @@ Ghaith Chrit, James Partsafas, Christina Darstbanian, Divleen Kaur Ahluwalia, Sr
 ## Meeting #4 January 28, 2022 - 12:30 pm
 **Participants**
 Ghaith Chrit, James Partsafas, Christina Darstbanian, Divleen Kaur Ahluwalia, Sriram Kanagalingham, Tony Yang, Jan Mikhail Alexei Ong
-
-# Topics Discussed:
  
 ### Requirements Needed for Front End 
 * Implementation of the chosen front-end style, design and structure.
