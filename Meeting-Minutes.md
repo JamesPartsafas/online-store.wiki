@@ -175,24 +175,24 @@ Ghaith Chrit, James Partsafas, Christina Darstbanian, Divleen Kaur Ahluwalia, Sr
 **Participants**
 Ghaith Chrit, James Partsafas, Christina Darstbanian, Divleen Kaur Ahluwalia, Sriram Kanagalingham, Tony Yang, Jan Mikhail Alexei Ong
 
-## Topics Discussed:
+# Topics Discussed:
  
-## Requirements Needed for Front End 
+### Requirements Needed for Front End 
 * Implementation of the chosen front-end style, design and structure.
 * Display homepage, product page, login page and error page.
 * Having a special page for admin and display the cart. 
 * Implement the user authentication.
 
-## Requirements Needed for Back End
+### Requirements Needed for Back End
 * Implement the back end functionalities of login page,cart.
 * Implement the user authentication
 
-## Requirements Needed for Database
+### Requirements Needed for Database
 * Adding a user table to database.
 
 Additionally discussed about testing cases.
 
-## Task division 
+### Task division 
 * Front end related tasks will be divided among front end developers 
 * Back end related tasks will be divided among Back end developers 
 
