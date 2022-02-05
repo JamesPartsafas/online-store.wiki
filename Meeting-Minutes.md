@@ -178,8 +178,8 @@ Ghaith Chrit, James Partsafas, Christina Darstbanian, Divleen Kaur Ahluwalia, Sr
 ## Topics Discussed:
  
 ## Requirements Needed for Front End 
-* Implementation of  the chosen front-end style, design and structure.
-* Display homepage, product page, login page and  error page.
+* Implementation of the chosen front-end style, design and structure.
+* Display homepage, product page, login page and error page.
 * Having a special page for admin and display the cart. 
 * Implement the user authentication.
 
@@ -190,7 +190,7 @@ Ghaith Chrit, James Partsafas, Christina Darstbanian, Divleen Kaur Ahluwalia, Sr
 ## Requirements Needed for Database
 * Adding a user table to database.
 
-Additionally discussed about  testing cases.
+Additionally discussed about testing cases.
 
 ## Task division 
 * Front end related tasks will be divided among front end developers 
@@ -207,11 +207,43 @@ Additionally discussed about  testing cases.
 Finish both front and back-end implementation of homepage, login page, authentication.
 
 
+***
+
+## Meeting #5 February 04, 2022 - 06:45 pm
+**Participants**
+Ghaith Chrit, James Partsafas, Christina Darstbanian, Divleen Kaur Ahluwalia, Sriram Kanagalingham, Tony Yang, Jan Mikhail Alexei Ong
+
+## New Issues
+- Tasks and child stories need to be linked to the epic story.
+- Stories/Substories need to list down tasks.
+- Stories need prioritization and risk analysis.
+- Title of commits needs the issue number.
+- To add logout page.
+
+## Backend Updates
+- Forms still have errors
+- Add product has been implemented
+- User database is finished
+- Registration and login page are working
+
+## Frontend Updates
+- Navbar and footer to be finished
+- Aisles page almost done
+- Sort by sub-category not yet implemented
+- Product page is implemented, not yet designed, some buttons to be fixed
+- Frontend registration and login page are almost done
+- Homepage skeleton done, graphics to be finished
+
+## Things to do
+- Admin page
+- Cart page
+- Continuous integration
+
 ## Meeting Minute Contributors
 
 This is to keep track of those who documented the meeting minutes.
-
 - Meeting Minutes Number 1: James Partsafas
 - Meeting Minutes Number 2: Ghaith Chrit
 - Meeting Minutes Number 3: Tony Yang
 - Meeting Minutes Number 4: Christina Darstbanian
+- Meeting Minutes Number 5: Jan Mikhail Alexei Ong
