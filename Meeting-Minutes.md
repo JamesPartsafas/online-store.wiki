@@ -213,20 +213,20 @@ Finish both front and back-end implementation of homepage, login page, authentic
 **Participants**
 Ghaith Chrit, James Partsafas, Christina Darstbanian, Divleen Kaur Ahluwalia, Sriram Kanagalingham, Tony Yang, Jan Mikhail Alexei Ong
 
-## New Issues
+### New Issues
 - Tasks and child stories need to be linked to the epic story.
 - Stories/Substories need to list down tasks.
 - Stories need prioritization and risk analysis.
 - Title of commits needs the issue number.
 - To add logout page.
 
-## Backend Updates
+### Backend Updates
 - Forms still have errors
 - Add product has been implemented
 - User database is finished
 - Registration and login page are working
 
-## Frontend Updates
+### Frontend Updates
 - Navbar and footer to be finished
 - Aisles page almost done
 - Sort by sub-category not yet implemented
@@ -234,12 +234,12 @@ Ghaith Chrit, James Partsafas, Christina Darstbanian, Divleen Kaur Ahluwalia, Sr
 - Frontend registration and login page are almost done
 - Homepage skeleton done, graphics to be finished
 
-## Things to do
+### Things to do
 - Admin page
 - Cart page
 - Continuous integration
 
-## Meeting Minute Contributors
+### Meeting Minute Contributors
 
 This is to keep track of those who documented the meeting minutes.
 - Meeting Minutes Number 1: James Partsafas
