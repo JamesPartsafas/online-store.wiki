@@ -237,6 +237,33 @@ Ghaith Chrit, James Partsafas, Christina Darstbanian, Divleen Kaur Ahluwalia, Sr
 - Cart page
 - Continuous integration
 
+***
+
+## Meeting #6 February 11, 2022 - 06:30 pm
+**Participants**
+Ghaith Chrit, James Partsafas, Christina Darstbanian, Divleen Kaur Ahluwalia, Sriram Kanagalingham, Tony Yang, Jan Mikhail Alexei Ong
+
+### New Issues
+- Product titles cause a crash if too long
+- Docker container is not accepting the postgres package (Only applies to Tony Yang)
+- Admin can use the add to Cart button
+
+### Backend Updates
+- Add cart feature has been implemented
+- User Authentication story is complete and closed
+
+### Frontend Updates
+- Product pages are finished
+- Homepage styling needs to be approved 
+
+### Things to do
+- Make a character limit for Product Titles
+- Product pages styling need to be done
+- Assist Tony to access the database
+- List pages styling needs to be done
+- Home pages styling needs to be done
+
+
 ### Meeting Minute Contributors
 
 This is to keep track of those who documented the meeting minutes.
@@ -245,3 +272,4 @@ This is to keep track of those who documented the meeting minutes.
 - Meeting Minutes Number 3: Tony Yang
 - Meeting Minutes Number 4: Christina Darstbanian
 - Meeting Minutes Number 5: Jan Mikhail Alexei Ong
+- Meeting Minutes Number 6: Sriram Kanagalingham
