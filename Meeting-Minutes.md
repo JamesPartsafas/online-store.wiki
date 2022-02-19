@@ -263,6 +263,52 @@ Ghaith Chrit, James Partsafas, Christina Darstbanian, Divleen Kaur Ahluwalia, Sr
 - List pages styling needs to be done
 - Home pages styling needs to be done
 
+***
+
+## Meeting #7 February 18, 2022 - 07:15 pm
+**Participants**
+Ghaith Chrit, James Partsafas, Christina Darstbanian, Divleen Kaur Ahluwalia, Sriram Kanagalingham, Tony Yang, Jan Mikhail Alexei Ong
+
+### Task Breakdown for front-end
+- Custom page for reverb object (DB entry)
+   * Jan
+- Add disclaimer to the footer 
+   * Jan
+- Cart page: add controls, buy button and input fields for payment details, etc.  
+   * Christina
+- Orders page for users to see/delete their orders 
+   * Ghaith
+- Bug fix for the details button 
+   * Christina
+   * Jan
+
+### Task Breakdown for back-end
+- Track purchases 
+   * James
+- See/delete user orders 
+   * Sriram
+
+### Additional Tasks Breakdown
+- Architecture Diagram 
+   * Tony
+   * Divleen
+
+### Additional Requirements
+* Write tests
+* Code cleanup
+
+### Extra Feature Choices
+* **Option 1**: Search functionality - implement extra sorting (search and filter by price, product etc.)
+* **Option 2**: Return item functionality - implement admin page to reveal and approve returns with deadline (with form)
+
+### Potential Features
+* Functionality to allow the admin to modify user orders
+
+### Tentative Tasks for Next Week
+* Start writing tests 
+
+***
+
 
 ### Meeting Minute Contributors
 
@@ -273,3 +319,4 @@ This is to keep track of those who documented the meeting minutes.
 - Meeting Minutes Number 4: Christina Darstbanian
 - Meeting Minutes Number 5: Jan Mikhail Alexei Ong
 - Meeting Minutes Number 6: Sriram Kanagalingham
+- Meeting Minutes Number 7: Divleen Kaur Ahluwalia
