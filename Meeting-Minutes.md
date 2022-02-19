@@ -271,27 +271,27 @@ Ghaith Chrit, James Partsafas, Christina Darstbanian, Divleen Kaur Ahluwalia, Sr
 
 ### Task Breakdown for front-end
 - Custom page for reverb object (DB entry)
-   * Jan
+   * Jan Mikhail Alexei Ong
 - Add disclaimer to the footer 
-   * Jan
+   * Jan Mikhail Alexei Ong
 - Cart page: add controls, buy button and input fields for payment details, etc.  
-   * Christina
+   * Christina Darstbanian
 - Orders page for users to see/delete their orders 
-   * Ghaith
+   * Ghaith Chrit
 - Bug fix for the details button 
-   * Christina
-   * Jan
+   * Christina Darstbanian
+   * Jan Mikhail Alexei Ong
 
 ### Task Breakdown for back-end
 - Track purchases 
-   * James
+   * James Partsafas
 - See/delete user orders 
-   * Sriram
+   * Sriram Kanagalingham
 
 ### Additional Tasks Breakdown
 - Architecture Diagram 
-   * Tony
-   * Divleen
+   * Tony Yang
+   * Divleen Kaur Ahluwalia
 
 ### Additional Requirements
 * Write tests
