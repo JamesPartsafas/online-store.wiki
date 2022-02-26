@@ -309,6 +309,24 @@ Ghaith Chrit, James Partsafas, Christina Darstbanian, Divleen Kaur Ahluwalia, Sr
 
 ***
 
+## Meeting #7 February 25, 2022 - 06:50 pm
+**Participants**
+Ghaith Chrit, James Partsafas, Christina Darstbanian, Divleen Kaur Ahluwalia, Sriram Kanagalingham, Tony Yang, Jan Mikhail Alexei Ong
+
+### New feature for sprint 4
+- Fuzzy search functionality (Confirmed with TA)
+- Create corresponding user stories during the current sprint (3)
+
+### Completed Tasks
+- [x] Set up the backend to track purchases (James)
+
+### Important Tasks
+- Finish architecture diagram during March break
+
+### Updates
+- Changed tables for issue #93
+
+***
 
 ### Meeting Minute Contributors
 
@@ -320,3 +338,4 @@ This is to keep track of those who documented the meeting minutes.
 - Meeting Minutes Number 5: Jan Mikhail Alexei Ong
 - Meeting Minutes Number 6: Sriram Kanagalingham
 - Meeting Minutes Number 7: Divleen Kaur Ahluwalia
+- Meeting Minutes Number 3: Tony Yang
