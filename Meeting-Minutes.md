@@ -343,6 +343,19 @@ Ghaith Chrit, James Partsafas, Christina Darstbanian, Divleen Kaur Ahluwalia, Sr
 - cleaning code and removing comments
 
 ***
+
+## Meeting #10 March 11, 2022 - 07:30 pm
+**Participants**
+Ghaith Chrit, James Partsafas, Christina Darstbanian, Divleen Kaur Ahluwalia, Sriram Kanagalingham, Tony Yang, Jan Mikhail Alexei Ong
+
+### Updates
+- Finished and uploaded architecture diagram
+- Cart page and footer almost done, to be completed this weekend
+- Created issues for search functionality
+- BUG for login and register error messages displaying at wrong place
+
+***
+
 ### Meeting Minute Contributors
 
 This is to keep track of those who documented the meeting minutes.
