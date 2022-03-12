@@ -356,7 +356,7 @@ Ghaith Chrit, James Partsafas, Christina Darstbanian, Divleen Kaur Ahluwalia, Sr
 
 ***
 
-### Meeting Minute Contributors
+## Meeting Minute Contributors
 
 This is to keep track of those who documented the meeting minutes.
 - Meeting Minutes Number 1: James Partsafas
