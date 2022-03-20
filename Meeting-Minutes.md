@@ -356,6 +356,20 @@ Ghaith Chrit, James Partsafas, Christina Darstbanian, Divleen Kaur Ahluwalia, Sr
 
 ***
 
+## Meeting #11 March 20, 2022 - 07:00 pm
+**Participants**
+Ghaith Chrit, James Partsafas, Christina Darstbanian, Divleen Kaur Ahluwalia, Sriram Kanagalingham, Tony Yang, Jan Mikhail Alexei Ong
+
+### Updates
+- Backend logic done
+
+### New Tasks
+- Backend logic tests
+- New controller to be added in the architecture diagram
+- Style guide in the wiki
+
+***
+
 ## Meeting Minute Contributors
 
 This is to keep track of those who documented the meeting minutes.
@@ -368,3 +382,5 @@ This is to keep track of those who documented the meeting minutes.
 - Meeting Minutes Number 7: Divleen Kaur Ahluwalia
 - Meeting Minutes Number 8: Tony Yang
 - Meeting Minutes Number 9: Christina Darstbanian
+- Meeting Minutes Number 10: Tony Yang
+- Meeting Minutes Number 11: Jan Mikhail Alexei Ong
