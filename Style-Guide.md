@@ -5,7 +5,7 @@
 
 ### CSS Class Naming Convention ###
 * Use lower-case-train-case.
-* Do not override standard Bootstrap5 classes; create your own specific class names.
+* Do not override standard Bootstrap classes; create your own specific class names.
 * New class definitions should be appended to the end of the file/section.
 
 ### Function Naming Convention ###
