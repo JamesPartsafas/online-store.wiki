@@ -4,7 +4,7 @@
 * Local variables may be non-descriptive.
 
 ### CSS Class Naming Convention ###
-* Use lower-case-train-case.
+* Use lower-case-train-case (also called kebab-case).
 * Do not override standard Bootstrap classes; create your own specific class names.
 * New class definitions should be appended to the end of the file/section.
 
