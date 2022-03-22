@@ -1,15 +1,18 @@
 # Naming Conventions #
 ### Variables and Constants Naming Convention ###
-* Use `camelCase`.
+* Use `camelCase` for JavaScript variables and constants.
+* Use `snake_case` for table column names.
 * Local variables may be non-descriptive.
 
 ### CSS Class Naming Convention ###
-* Use `lower-case-train-case` (also called `kebab-case`).
+* Use `lower-case-train-case` (also called `kebab-case`) for CSS classes.
+* Use `PascalCase` for PHP classes.
 * Do not override standard Bootstrap classes; create your own specific class names.
 * New class definitions should be appended to the end of the file/section.
 
 ### Function Naming Convention ###
-* Use `camelCase`.
+* Use `camelCase` for JavaScript and PHP function definitions.
+* Use `snake_case` for test case function definitions.
 * Use descriptive function names.
 * New function definitions should be appended to the end of the file/section.
 
