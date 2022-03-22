@@ -1,13 +1,13 @@
 # Naming Conventions #
-## Variables and Constants Naming Convention ##
+### Variables and Constants Naming Convention ###
 * Use camelCase.
 * Local variables may be non-descriptive.
 
-## CSS Class Naming Convention ##
+### CSS Class Naming Convention ###
 * Use lower-case-train-case.
 * Do not override standard Bootstrap5 classes; create your own specific class names.
 
-## Function Naming Convention ##
+### Function Naming Convention ###
 * Use camelCase.
 * Use descriptive function names.
 
