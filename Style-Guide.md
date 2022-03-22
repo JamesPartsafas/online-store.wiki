@@ -15,6 +15,7 @@
 * Provide at least a single line comment prior to Javascript function definitions using //.
 * Provide at least a single line comment, and any relevant tags, prior to PHP function definitions using Javadoc style comments.
 * Delineate and end large sections of related code with /*...*/ with capitalized headers.
+* When necessary, add comments to lines of code one line above.
 
 # Code Formatting and Whitespace #
 * Align opening and closing brackets.
