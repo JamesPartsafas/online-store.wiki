@@ -1,18 +1,24 @@
----THE FOLLOWING IS A SAMPLE---
+#Naming Conventions#
+##Variables and Constants Naming Convention##
+* Use camelCase.
+* Local variables may be non-descriptive.
 
-Variable Naming Convention:
+##CSS Class Naming Convention##
+* Use lower-case-train-case.
+* Do not override standard Bootstrap5 classes; create your own specific class names.
 
-e.g. xVariableName
+##Function Naming Convention##
+* Use camelCase.
+* Use descriptive function names.
 
-The variable name is composed of two parts. The 'x' is a lowercase letter that will indicate the context in which the variable is used.
-Letters:
+#Comments#
+* Provide at least a single line comment prior to Javascript function definitions using //.
+* Provide at least a single line comment, and any relevant tags, prior to PHP function definitions using Javadoc style comments.
+* Delineate and end large sections of related code with /*...*/ with capitalized headers.
 
-    m - Class Member Variables
-    c - Constants
-    w - Work variables, used for data manipulation inside a function
-    i - Input variable/parameter e.g. ThisIsAFunction(string iInputText)
-    o - Output variable
-
-Function Naming Convention:
-
-PascalCase: The first letter of every word shall be uppercase.
+#Code Formatting and Whitespace#
+* Align opening and closing brackets.
+* Align opening and closing tags.
+* Indent internal blocks of code.
+* Indent internal tags when possible.
+* Use shorthand for favicons when possible.
