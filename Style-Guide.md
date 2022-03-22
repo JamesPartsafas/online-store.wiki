@@ -3,20 +3,20 @@
 * Use camelCase.
 * Local variables may be non-descriptive.
 
-##CSS Class Naming Convention##
+## CSS Class Naming Convention ##
 * Use lower-case-train-case.
 * Do not override standard Bootstrap5 classes; create your own specific class names.
 
-##Function Naming Convention##
+## Function Naming Convention ##
 * Use camelCase.
 * Use descriptive function names.
 
-#Comments#
+# Comments #
 * Provide at least a single line comment prior to Javascript function definitions using //.
 * Provide at least a single line comment, and any relevant tags, prior to PHP function definitions using Javadoc style comments.
 * Delineate and end large sections of related code with /*...*/ with capitalized headers.
 
-#Code Formatting and Whitespace#
+# Code Formatting and Whitespace #
 * Align opening and closing brackets.
 * Align opening and closing tags.
 * Indent internal blocks of code.
