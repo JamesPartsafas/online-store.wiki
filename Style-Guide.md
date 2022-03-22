@@ -24,4 +24,4 @@
 * Align opening and closing tags.
 * Indent internal blocks of code.
 * Indent internal tags when possible.
-* Use shorthand for favicons when possible.
+* Use the <i> class instead of Pure SVG for icons, when possible.
