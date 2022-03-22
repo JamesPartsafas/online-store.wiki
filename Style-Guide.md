@@ -6,10 +6,12 @@
 ### CSS Class Naming Convention ###
 * Use lower-case-train-case.
 * Do not override standard Bootstrap5 classes; create your own specific class names.
+* New class definitions should be appended to the end of the file/section.
 
 ### Function Naming Convention ###
 * Use camelCase.
 * Use descriptive function names.
+* New function definitions should be appended to the end of the file/section.
 
 # Comments #
 * Provide at least a single line comment prior to Javascript function definitions using //.
