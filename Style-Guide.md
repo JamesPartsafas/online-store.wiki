@@ -1,5 +1,5 @@
-#Naming Conventions#
-##Variables and Constants Naming Convention##
+# Naming Conventions #
+## Variables and Constants Naming Convention ##
 * Use camelCase.
 * Local variables may be non-descriptive.
 
