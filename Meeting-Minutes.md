@@ -370,6 +370,28 @@ Ghaith Chrit, James Partsafas, Christina Darstbanian, Divleen Kaur Ahluwalia, Sr
 
 ***
 
+## Meeting #12 March 25, 2022 - 07:30 pm
+**Participants**
+Ghaith Chrit, James Partsafas, Christina Darstbanian, Divleen Kaur Ahluwalia, Sriram Kanagalingham, Tony Yang, Jan Mikhail Alexei Ong
+
+### Updates
+- Backend for search functionality is done
+
+### To-do
+- Implement frontend for search functionality
+- Implement search bar (header)
+- Finish polishing code to adhere to conventions
+
+### Presentation
+- intro, motivation/need/how to make money Christina
+- non functional requirements Christina
+- 2 people on architecture Divleen
+- frameworks used/challenges with them Divleen
+- demo James
+- lessons learned/conclusion James
+
+***
+
 ## Meeting Minute Contributors
 
 This is to keep track of those who documented the meeting minutes.
@@ -384,3 +406,4 @@ This is to keep track of those who documented the meeting minutes.
 - Meeting Minutes Number 9: Christina Darstbanian
 - Meeting Minutes Number 10: Tony Yang
 - Meeting Minutes Number 11: Jan Mikhail Alexei Ong
+- Meeting Minutes Number 12: Tony Yang
