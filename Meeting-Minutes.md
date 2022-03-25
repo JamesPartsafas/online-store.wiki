@@ -390,6 +390,13 @@ Ghaith Chrit, James Partsafas, Christina Darstbanian, Divleen Kaur Ahluwalia, Sr
 - demo James
 - lessons learned/conclusion James
 
+### Report
+- summary, velocity christina
+- architecture, Infrastructure (describe frameworks used) divleen
+- Name conventions + code jan
+- testing ghaith
+- static analysis james
+
 ***
 
 ## Meeting Minute Contributors
