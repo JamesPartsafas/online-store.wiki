@@ -399,6 +399,21 @@ Ghaith Chrit, James Partsafas, Christina Darstbanian, Divleen Kaur Ahluwalia, Sr
 
 ***
 
+## Meeting #13 April 3, 2022 - 10:00 am
+**Participants**
+Ghaith Chrit, James Partsafas, Christina Darstbanian, Divleen Kaur Ahluwalia, Sriram Kanagalingham, Tony Yang, Jan Mikhail Alexei Ong
+
+### Updates
+- Presentation slides for frameworks and architecture are done
+
+### To-do
+- Architecture and Infrastructure (Report): Divleen
+- Velocity (Report), Presentation slides: Christina
+- Testing (Report): Ghaith
+- Frontend search: Tony
+
+***
+
 ## Meeting Minute Contributors
 
 This is to keep track of those who documented the meeting minutes.
@@ -414,3 +429,4 @@ This is to keep track of those who documented the meeting minutes.
 - Meeting Minutes Number 10: Tony Yang
 - Meeting Minutes Number 11: Jan Mikhail Alexei Ong
 - Meeting Minutes Number 12: Tony Yang
+- Meeting Minutes Number 13: Divleen Kaur Ahluwalia
